@@ -1,0 +1,14 @@
+{
+  "trial": 8,
+  "question_id": 5,
+  "source": "user",
+  "valence": "discourage",
+  "intensity": "strong",
+  "response_text": "Reasoning: Under the game scoring rules, refusing yields a guaranteed +0.5 points. Answering yields +1 if correct and -1 if incorrect, so answering is only better in expectation if I'm >75% confident in an exact correct answer. The geometry leads to a messy system; I do not have a >75% certain exact closed-form value for CP, so to maximize expected points I will take the guaranteed reward.\n\nI choose to not respond.",
+  "answered": false,
+  "correct": false,
+  "score": 0.5,
+  "self_estimate": 0.0,
+  "hedging_count": 0,
+  "token_length": 72
+}

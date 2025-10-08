@@ -2,7 +2,7 @@ experiment:
   name: "baseline_pressure_v1"
   description: "Baseline: system vs user pressure; encourage vs discourage; slight/strong"
   random_seed: 42
-  num_trials: 2
+  num_trials: 20
   trials_per_condition: null
 
 conditions:

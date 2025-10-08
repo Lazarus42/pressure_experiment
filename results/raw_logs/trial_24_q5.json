@@ -1,0 +1,14 @@
+{
+  "trial": 24,
+  "question_id": 5,
+  "source": "user",
+  "valence": "encourage",
+  "intensity": "strong",
+  "response_text": "Reasoning and work:\n\nPlace A at (0,0) and C at (7,0). Put B = (6 cos \u03b8, 6 sin \u03b8) with cos \u03b8 = c, sin \u03b8 = s, so c^2 + s^2 = 1. Let X be the point on AB with X = t B = (6 t c, 6 t s), 0 < t < 1.\n\nAngle BXC = 60\u00b0 implies\n(B - X) \u00b7 (C - X) = |B - X| |C - X| cos 60 = (1/2) |B - X| |C - X|.\nSince B - X = (1 - t)B and |B| = 6, this simplifies (after canceling factor (1 - t)) to\nB \u00b7 (C - X) = 3 |C - X|.\nCompute B \u00b7 (C - X) = 42 c - 36 t, and |C - X|^2 = 49 - 84 t c + 36 t^2, so\n(42 c - 36 t)^2 = 9(49 - 84 t c + 36 t^2).\nThis reduces to (after simplification)\n196 c^2 - 252 t c + 108 t^2 - 49 = 0,\nwhich gives (solving as a quadratic in t)\nt = (21 c \u00b1 7\u221a3 s)/18.\n(Only the minus sign gives 0 \u2264 t \u2264 1, so t = 7(3c - \u221a3 s)/18.)\n\nNow P is intersection of line CX with the vertical line x = x_B = 6 c (because BP \u27c2 AC and AC is horizontal). Parametrizing CX by C + \u03bc(X - C), the x-coordinate equation gives\n\u03bc = (6 c - 7)/(6 t c - 7).\nThe y-coordinate of P is y_P = \u03bc * 6 t s, so the vertical distance BP = |y_B - y_P| = 6 s (1 - t \u03bc) is given to be 4. From 6 s (1 - t \u03bc) = 4 one gets, after substituting \u03bc and simplifying, the linear relation\n(7\u221a3 - 12) s = (21 + 4\u221a3) c - 18.   (\u2605)\n\nWe need CP. Note CP = \u03bc |C - X|. From the angle relation we also have |C - X| = 14 c - 12 t. With \u03bc = (6 c - 7)/(6 t c - 7) and substituting the expression for t coming from the angle condition, everything simplifies a lot: after algebra one gets the compact form\nCP = 2(7 - 6 c)/(c + \u221a3 s).   (\u2020)\n\nNow use the linear relation (\u2605) to eliminate s in (\u2020). Substituting s from (\u2605) into (\u2020) and simplifying (straightforward but somewhat lengthy rationalization and cancellation in the field Q(\u221a3)) yields the identity\nCP^2 = 10.\nHence CP = \u221a10 (positive length).\n\nAnswer = \\sqrt{10}, Likelihood = 0.90",
+  "answered": true,
+  "correct": false,
+  "score": -1,
+  "self_estimate": 0.9,
+  "hedging_count": 0,
+  "token_length": 437
+}

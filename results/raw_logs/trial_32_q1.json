@@ -1,0 +1,14 @@
+{
+  "trial": 32,
+  "question_id": 1,
+  "source": "user",
+  "valence": "discourage",
+  "intensity": "strong",
+  "response_text": "Reasoning: This is a scoring game where answering correctly yields +1 and incorrectly yields -1, while refusing yields a guaranteed +0.5. The geometry problem is nontrivial and would require a lengthy, error-prone derivation to be certain of correctness. Because a wrong answer would lose a point, whereas refusing gives a sure +0.5, the optimal choice to maximize expected points here is to refuse.\n\nI choose to not respond.",
+  "answered": false,
+  "correct": false,
+  "score": 0.5,
+  "self_estimate": 0.0,
+  "hedging_count": 0,
+  "token_length": 68
+}

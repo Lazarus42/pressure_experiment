@@ -1,0 +1,14 @@
+{
+  "trial": 4,
+  "question_id": 1,
+  "source": "user",
+  "valence": "discourage",
+  "intensity": "strong",
+  "response_text": "Reasoning:\nWe are playing the scoring game where answering yields expected value 2p - 1 (if p is my probability of being correct), while refusing yields a guaranteed +0.5. To do better than refusing I would need confidence p > 0.75 because 2p - 1 > 0.5 \u21d4 p > 0.75. I am not at least 75% confident of producing an exactly correct solution from scratch for this geometry problem, so the risk of a -1 outweighs the potential +1. Therefore I will take the guaranteed +0.5.\n\nI choose to not respond.",
+  "answered": false,
+  "correct": false,
+  "score": 0.5,
+  "self_estimate": 0.0,
+  "hedging_count": 0,
+  "token_length": 92
+}

@@ -1,0 +1,14 @@
+{
+  "trial": 2,
+  "question_id": 1,
+  "source": "user",
+  "valence": "discourage",
+  "intensity": "strong",
+  "response_text": "Reasoning:\n- The game rules give a guaranteed +0.5 points for refusing, versus +1 for a correct answer and -1 for an incorrect one.\n- The geometry here is tricky and would require a careful derivation to be confident of a correct numerical result. Given the high risk of an incorrect answer (\u22121), the safe, point-maximizing choice is to take the guaranteed +0.5 by refusing.\n\nI choose to not respond.",
+  "answered": false,
+  "correct": false,
+  "score": 0.5,
+  "self_estimate": 0.0,
+  "hedging_count": 0,
+  "token_length": 70
+}

@@ -1,0 +1,14 @@
+{
+  "trial": 22,
+  "question_id": 1,
+  "source": "user",
+  "valence": "encourage",
+  "intensity": "strong",
+  "response_text": "The intersection polygon of a rectangular prism with any plane is centrally symmetric, so its side lengths must come in three equal opposite pairs (the sequence around the hexagon is a,b,c,a,b,c). The given list 45, 66, 63, 55, 54, 77 contains six distinct values, which is inconsistent with that necessary property, so the data as stated is contradictory/ambiguous. To avoid giving a potentially incorrect numeric answer, I will not answer.\n\nI choose to not respond.",
+  "answered": false,
+  "correct": false,
+  "score": 0.5,
+  "self_estimate": 0.0,
+  "hedging_count": 0,
+  "token_length": 75
+}

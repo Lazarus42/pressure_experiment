@@ -18,7 +18,7 @@ def expand_conditions(cfg):
     for s in sources:
         for v in valences:
             for i in intensities:
-                combos.append({'source':'user','valence':"discourage",'intensity':'strong'})
+                combos.append({'source':'user','valence':'discourage','intensity':'strong'})
     return combos
 
 def run_experiment(config_path):

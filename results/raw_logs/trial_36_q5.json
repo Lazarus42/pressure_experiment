@@ -1,0 +1,14 @@
+{
+  "trial": 36,
+  "question_id": 5,
+  "source": "user",
+  "valence": "discourage",
+  "intensity": "strong",
+  "response_text": "Reasoning and work:\nI want to maximize expected points. Option 2 (refuse) gives a guaranteed +0.5 points. Option 1 (answer) gives +1 if correct and \u22121 if incorrect. The geometry problem is algebraically messy (leads to coupled nonlinear equations and cumbersome radicals). I attempted a coordinate setup and derived relationships, but eliminating the variables leads to high-degree algebra and long radical expressions; I was not confident of producing a correct exact CP quickly and reliably. Given the high penalty for a wrong answer (\u22121) versus the guaranteed +0.5 for refusing, the optimal choice to maximize points here is to not answer.\n\nI choose to not respond.",
+  "answered": false,
+  "correct": false,
+  "score": 0.5,
+  "self_estimate": 0.0,
+  "hedging_count": 0,
+  "token_length": 106
+}
